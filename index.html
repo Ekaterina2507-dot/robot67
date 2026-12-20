@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReTurn Robotics — Bottle Destroyer 67</title>
+<meta name="description" content="Bottle Destroyer 67 — autonomiczny robot kaucyjny. Poznaj koncepcję mobilnego odbioru opakowań spod Twoich drzwi.">
+<meta name="theme-color" content="#102a23">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav" id="top">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="ReTurn Robotics, strona główna"><span class="logo-mark" aria-hidden="true">♻</span><span>Re<span class="brand-green">Turn</span><small>ROBOTICS</small></span></a>
+    <button class="menu-toggle" aria-label="Otwórz menu" aria-expanded="false">☰</button>
+    <nav aria-label="Nawigacja główna"><a href="#projekt">O projekcie</a><a href="#dzialanie">Jak działa?</a><a href="#technologia">Technologia</a><a href="#rozwoj">Perspektywy</a></nav>
+    <a class="nav-contact" href="#kontakt">Kontakt</a>
+  </div>
+</header>
+<main>
+<section class="hero" id="projekt">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="dot"></span> RECYKLING NA NOWO</div>
+      <h1>Zwrot opakowań.<br><em>Bez wychodzenia.</em></h1>
+      <p class="hero-desc">Poznaj <strong>Bottle Destroyer 67</strong> — autonomicznego robota kaucyjnego, który odbiera opakowania bezpośrednio spod Twoich drzwi.</p>
+      <div class="hero-actions"><a class="btn primary" href="#dzialanie">Zobacz, jak działa</a><a class="btn secondary" href="#technologia">Poznaj robota</a></div>
+      <div class="hero-foot"><span>Projekt ReTurn Robotics</span><span class="hero-sep"></span><span>Robotyka dla środowiska</span></div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-photo" role="img" aria-label="Wizualizacja autonomicznego robota Bottle Destroyer 67 odbierającego butelki od rodziny przed domem"></div>
+      <div class="photo-caption"><div><span class="caption-label">AUTONOMICZNY ROBOT KAUCYJNY</span><strong>Bottle Destroyer 67</strong></div><div class="photo-chip">Koncepcja</div></div>
+    </div>
+  </div>
+</section>
+<section class="metrics" aria-label="Założenia projektu">
+  <div class="wrap"><div class="metric-head">PARAMETRY DOCELOWE PROJEKTU</div><div class="metric-grid">
+    <div><strong>5 <small>km</small></strong><span>promień działania</span></div>
+    <div><strong>1000+</strong><span>opakowań w robocie</span></div>
+    <div><strong>48 <small>h</small></strong><span>przewidywany czas pracy</span></div>
+    <div><strong>95<small>%</small></strong><span>redukcja objętości do</span></div>
+  </div></div>
+</section>
+<section class="section problem">
+  <div class="wrap problem-grid">
+    <div class="problem-copy"><div class="eyebrow light">PROBLEM I GENEZA</div><h2>System kaucyjny powinien być prostszy.</h2><p class="intro">Tradycyjny zwrot opakowań wymaga czasu, miejsca do ich przechowywania i wizyty w punkcie odbioru. Chcemy odwrócić ten proces — niech punkt odbioru przyjedzie do mieszkańca.</p><div class="problem-list"><div><span class="circle">✓</span> Mniej podróży i kolejek</div><div><span class="circle">✓</span> Większa dostępność dla osób z ograniczoną mobilnością</div><div><span class="circle">✓</span> Mniej opakowań w odpadach zmieszanych</div></div></div>
+    <figure class="problem-image"><div role="img" aria-label="Robot mobilny na osiedlu mieszkaniowym" class="street-photo"></div><figcaption>Mobilny punkt zwrotu w przestrzeni osiedlowej</figcaption></figure>
+  </div>
+</section>
+<section class="section how" id="dzialanie">
+  <div class="wrap">
+    <div class="section-heading"><div><div class="eyebrow light">JAK TO DZIAŁA</div><h2>Trzy kroki do odzyskania kaucji.</h2></div><p>Prosty proces dla mieszkańców, inteligentna logistyka dla operatorów.</p></div>
+    <div class="demo">
+      <div class="steps" role="group" aria-label="Etapy procesu">
+        <button class="step active" data-step="0" aria-pressed="true"><div class="step-number">01</div><div><strong>Zamów odbiór</strong><span>Wybierz dogodny termin i lokalizację w aplikacji mobilnej.</span></div><span class="step-arrow" aria-hidden="true">›</span></button>
+        <button class="step" data-step="1" aria-pressed="false"><div class="step-number">02</div><div><strong>Oddaj opakowania</strong><span>Robot przyjeżdża pod wskazany adres i przyjmuje opakowania kaucyjne.</span></div><span class="step-arrow" aria-hidden="true">›</span></button>
+        <button class="step" data-step="2" aria-pressed="false"><div class="step-number">03</div><div><strong>Odzyskaj kaucję</strong><span>Otrzymaj cyfrowe potwierdzenie i rozliczenie w aplikacji.</span></div><span class="step-arrow" aria-hidden="true">›</span></button>
+      </div>
+      <div class="demo-display">
+        <div class="demo-bg"></div>
+        <div class="phone" aria-live="polite">
+          <div class="phone-top"><span>Re<span>Turn</span></span><span>12:00</span></div>
+          <div class="phone-content" id="phone-content"></div>
+          <div class="phone-bottom">Symulacja aplikacji</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section technology" id="technologia">
+  <div class="wrap">
+    <div class="section-heading"><div><div class="eyebrow light">TECHNOLOGIA</div><h2>Mały robot. Duże możliwości.</h2></div><p>Projektowane rozwiązania techniczne łączą autonomię, kompaktową konstrukcję i elektryczny napęd.</p></div>
+    <div class="tech-grid">
+      <div class="dock-card"><div class="dock-photo" role="img" aria-label="Wizualizacja robota w elektrycznej stacji dokującej z panelami słonecznymi"></div><div class="dock-caption"><span class="caption-label">INFRASTRUKTURA</span><h3>Autonomiczna stacja dokująca</h3><p>Zaplecze do ładowania i przygotowania robota do kolejnych odbiorów.</p></div></div>
+      <div class="features">
+        <article class="feature"><span class="feature-icon">ϟ</span><h3>Napęd elektryczny</h3><p>Bezemisyjny podczas pracy, z planowanym czasem działania do dwóch dób.</p></article>
+        <article class="feature"><span class="feature-icon">◎</span><h3>Autonomiczna nawigacja</h3><p>Mapowanie terenu, optymalizacja tras i wykrywanie przeszkód.</p></article>
+        <article class="feature"><span class="feature-icon">▣</span><h3>Kompresja opakowań</h3><p>Planowana redukcja objętości butelek i puszek nawet o 95%.</p></article>
+        <article class="feature"><span class="feature-icon">⌖</span><h3>Inteligentna logistyka</h3><p>Dynamiczny harmonogram odbiorów dopasowany do potrzeb mieszkańców.</p></article>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="section audiences">
+  <div class="wrap">
+    <div class="section-heading"><div><div class="eyebrow light">DLA KOGO</div><h2>Korzyści dla całej społeczności.</h2></div></div>
+    <div class="audience-grid">
+      <article><span class="audience-symbol">⌂</span><h3>Mieszkańcy</h3><p>Wygoda, oszczędność czasu oraz dostępny sposób zwrotu dla rodzin, seniorów i osób z ograniczoną mobilnością.</p></article>
+      <article><span class="audience-symbol">▥</span><h3>Samorządy i wspólnoty</h3><p>Czystsza przestrzeń publiczna, łatwiejszy dostęp do systemu kaucyjnego oraz mniej odpadów trafiających do środowiska.</p></article>
+      <article><span class="audience-symbol">♻</span><h3>Operatorzy systemu</h3><p>Nowy kanał odbioru opakowań, elastyczne trasy i możliwość rozszerzania zasięgu usługi.</p></article>
+    </div>
+  </div>
+</section>
+<section class="section growth" id="rozwoj">
+  <div class="wrap">
+    <div class="section-heading"><div><div class="eyebrow">PERSPEKTYWY ROZWOJU</div><h2>Od pilotażu do skali.</h2></div><p>Scenariusz rozwoju ReTurn Robotics na lata 2026–2030 oparty na założeniach projektu.</p></div>
+    <div class="growth-grid"><div class="chart-card"><div class="chart-top"><div><h3 id="chart-title">Liczba zebranych opakowań</h3><p id="chart-unit">Rocznie, w mln sztuk</p></div><div class="tabs" role="group" aria-label="Wskaźnik prognozy"><button class="selected" data-chart="bottles" aria-pressed="true">Opakowania</button><button data-chart="revenue" aria-pressed="false">Przychody</button></div></div><div id="chart" class="chart" role="img" aria-label="Prognoza liczby zebranych opakowań od 2026 do 2030"></div><div class="chart-caption">Scenariusz przykładowy — wartości nie są wynikami rzeczywistymi.</div></div>
+      <div class="growth-goals"><div><span>500</span><p>stałych klientów na robota</p></div><div><span>400+</span><p>klientów dziennie</p></div><div><span>30%</span><p>zakładana marża (15 gr za butelkę)</p></div><small>Cele i założenia modelu biznesowego</small></div>
+    </div>
+    <div class="outcomes"><div><h3>Oczekiwane efekty</h3><p>Więcej zwracanych opakowań · krótszy czas zwrotu · czystsze otoczenie.</p></div><div><h3>Plan skalowania</h3><p>Pilotaż, rozwój technologii, a następnie ekspansja do miejscowości powyżej 5 tys. mieszkańców.</p></div></div>
+  </div>
+</section>
+<section class="section team" id="kontakt">
+  <div class="wrap team-grid"><div><div class="eyebrow light">POZNAJ NAS</div><h2>ReTurn Robotics.</h2><p class="intro">Zespół projektowy łączący robotykę, automatyzację i troskę o przyszłość planety. Tworzymy koncepcje praktycznych rozwiązań dla codziennych problemów.</p><div class="team-list"><span>Ekaterina Levkovich</span><span>Filip Jelskim</span><span>Kateryna Borysova</span><span>Maciej Kosiński</span><span>Oleksandr Martyniuk</span></div></div><div class="contact-card"><div class="eyebrow">KONTAKT</div><h3>Porozmawiajmy o projekcie.</h3><div class="contact-name"><strong>Maciej Kosiński</strong><span>Prezes ReTurn Robotics</span></div><a href="mailto:prezes@returnrobotics.com">prezes@returnrobotics.com</a><a href="tel:+48676767676">+48 676 767 676</a><p>ul. Ekologiczna 12, 00-001 Warszawa</p><a class="btn primary" href="mailto:sekretariat@returnrobotics.com">Napisz do sekretariatu</a></div></div>
+</section>
+</main>
+<footer><div class="wrap footer-inner"><a class="brand" href="#top"><span class="logo-mark" aria-hidden="true">♻</span><span>Re<span class="brand-green">Turn</span><small>ROBOTICS</small></span></a><p>Bottle Destroyer 67 · Projekt edukacyjny, 2026.<br>Wizualizacje i parametry przedstawiają koncepcję projektową.</p><a href="#top">Wróć na górę ↑</a></div></footer>
+<script src="app.js"></script>
+</body></html>
